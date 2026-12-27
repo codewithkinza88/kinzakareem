@@ -1,47 +1,30 @@
-# Data Science & Systems Architecture Portfolio
+# Kinza Kareem — Aspiring Data Scientist
 
-Welcome to my core engineering repository. I am a Data Science student specializing in constructing scalable data analytics pipelines, optimizing software memory layers, and programming edge-intelligence firmware.
+Live portfolio: [kinzakareem.cv](https://kinzakareem.cv)
 
-This page hosts the source architecture for my interactive personal portfolio website and acts as a central hub for major production frameworks.
+BSDS student and aspiring data scientist skilled in Python, SQL and data analytics, with hands-on projects in AI, databases and app development.
 
----
+## Sections
 
-## ⚡ Core Technical Capabilities
+Hero → About → Skills → Projects → Certificates → Achievements → Education → Contact
 
-| Domain | Engineering Stack & Competencies |
-| :--- | :--- |
-| **Data Architecture** | Deep Data Analytics, Real-Time Telemetry Pipeline Design, Feature Engineering |
-| **Languages** | C++ Standard Engine, Python, JavaScript (Node.js) |
-| **Hardware & Edge** | Embedded Firmware Architecture, ESP32, Arduino UNO, Sensor Telemetry I/O |
-| **Methodologies** | Advanced Object-Oriented Programming (OOP), Data Encapsulation, System Optimization |
+## Featured Projects
 
----
+1. **Habit Garden** — Python/Flet habit-tracker app for Android.
+2. **Hotel Management System** — Hotel ERP database with 8 tables and 24 MySQL queries (XAMPP / phpMyAdmin).
+3. **ThreatLens** — Python security-focused project.
+4. **AI — Your Personal Kitchen** — AI-powered kitchen helper project.
+5. **Personal Finance Tracker** — Track income, expenses and savings in Python.
+6. **Weather Information App** — Live weather information app built in Python.
 
-## 📂 Featured Case Studies & Repositories
+### Smaller Projects
 
-### 1. 🛠️ Academic Record Management System
-* **Domain:** Object-Oriented Development & Memory Optimization
-* **Core Stack:** Native C++ Engine, Standard Input/Output Stream Headers
-* **Architecture:** An optimized relational data logger built to safely manage system configurations without external heavy database engines. Implements strict data encapsulation rules, inheritance models, and secure pointer tracking for high-efficiency computational workflows.
+- **Password Generator** — Secure Python CLI password generator with entropy analysis and unit tests.
+- **To-Do List Application** — Python task manager with persistence, filtering and statistics.
 
-### 2. 🚦 Smart Streetlight Control & Analytics Framework
-* **Domain:** IoT, Embedded Systems & Continuous Telemetry Ingestion
-* **Core Stack:** ESP32 Microcontroller Firmware, Arduino Framework, Full-Stack Web Interface
-* **Architecture:** An automated edge computing system integrating physical grid components with an interactive cloud tracking layer. The system processes physical environmental variables in real time while logging, parsing, and formatting vehicle traffic volume metrics for analytical ingestion.
+## Connect
 
----
-
-## 🌐 Live Interactive Deployment
-
-The fully responsive, high-end editorial web workspace featuring a custom canvas-driven data tracking cursor trail and dynamic mouse-tracking grid glow modules is live.
-
-👉 **[Launch Live Portfolio Website](YOUR_GITHUB_PAGES_LIVE_URL)**
-
----
-
-## 📬 Let's Connect
-
-If you are looking to collaborate on data infrastructure, embedded logic, or machine learning deployments, feel free to connect via the professional landing points on the main live site interface.
-
----
-*Architected and Engineered with precision.*
+- **Email:** dsanalystkinza@gmail.com
+- **LinkedIn:** [linkedin.com/in/kinzakareem](https://www.linkedin.com/in/kinzakareem/)
+- **GitHub:** [github.com/codewithkinza88](https://github.com/codewithkinza88)
+- **Portfolio:** [kinzakareem.cv](https://kinzakareem.cv)
