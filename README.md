@@ -1,35 +1,47 @@
-# Kinza Kareem — Portfolio
+# Data Science & Systems Architecture Portfolio
 
-**Aspiring Data Scientist | Generative & Agentic AI | Python, SQL & Data Analytics**
+Welcome to my core engineering repository. I am a Data Science student specializing in constructing scalable data analytics pipelines, optimizing software memory layers, and programming edge-intelligence firmware.
 
-Live site: https://kinzakareem.cv
+This page hosts the source architecture for my interactive personal portfolio website and acts as a central hub for major production frameworks.
 
-BS Data Science (BSDS) 2025–2029, Baba Guru Nanak University, Nankana Sahib.
+---
 
-## Skills
+## ⚡ Core Technical Capabilities
 
-Python, SQL, MySQL, Data Analytics, Machine Learning basics, Generative & Agentic AI, Git/GitHub, HTML/CSS/JavaScript.
+| Domain | Engineering Stack & Competencies |
+| :--- | :--- |
+| **Data Architecture** | Deep Data Analytics, Real-Time Telemetry Pipeline Design, Feature Engineering |
+| **Languages** | C++ Standard Engine, Python, JavaScript (Node.js) |
+| **Hardware & Edge** | Embedded Firmware Architecture, ESP32, Arduino UNO, Sensor Telemetry I/O |
+| **Methodologies** | Advanced Object-Oriented Programming (OOP), Data Encapsulation, System Optimization |
 
-## Certifications & Achievements
+---
 
-- 10 Google certifications in AI & Data Analytics
-- Selected for HEC DLSEI 3.0 (Coursera)
-- Pak Angels Gen AI Top Performer
-- BijliCheck project team leader
+## 📂 Featured Case Studies & Repositories
 
-## Featured Projects
+### 1. 🛠️ Academic Record Management System
+* **Domain:** Object-Oriented Development & Memory Optimization
+* **Core Stack:** Native C++ Engine, Standard Input/Output Stream Headers
+* **Architecture:** An optimized relational data logger built to safely manage system configurations without external heavy database engines. Implements strict data encapsulation rules, inheritance models, and secure pointer tracking for high-efficiency computational workflows.
 
-- [ThreatLens](https://github.com/codewithkinza88/threatlens)
-- [Personal Finance Tracker](https://github.com/codewithkinza88/personal-finance-tracker)
-- [Weather Information App](https://github.com/codewithkinza88/weather-information-app)
-- [AI Your Personal Kitchen](https://github.com/codewithkinza88/Ai-Your-Personal-Kitchen)
-- [Password Generator](https://github.com/codewithkinza88/password-generator)
-- [To-Do List Application](https://github.com/codewithkinza88/to-do-list-application)
-- Hotel Management System (MySQL ERP database project)
-- Habit Garden (Python/Flet habit tracker app)
+### 2. 🚦 Smart Streetlight Control & Analytics Framework
+* **Domain:** IoT, Embedded Systems & Continuous Telemetry Ingestion
+* **Core Stack:** ESP32 Microcontroller Firmware, Arduino Framework, Full-Stack Web Interface
+* **Architecture:** An automated edge computing system integrating physical grid components with an interactive cloud tracking layer. The system processes physical environmental variables in real time while logging, parsing, and formatting vehicle traffic volume metrics for analytical ingestion.
 
-## Contact
+---
 
-- Email: dsanalystkinza@gmail.com
-- LinkedIn: https://www.linkedin.com/in/kinzakareem
-- GitHub: https://github.com/codewithkinza88
+## 🌐 Live Interactive Deployment
+
+The fully responsive, high-end editorial web workspace featuring a custom canvas-driven data tracking cursor trail and dynamic mouse-tracking grid glow modules is live.
+
+👉 **[Launch Live Portfolio Website](YOUR_GITHUB_PAGES_LIVE_URL)**
+
+---
+
+## 📬 Let's Connect
+
+If you are looking to collaborate on data infrastructure, embedded logic, or machine learning deployments, feel free to connect via the professional landing points on the main live site interface.
+
+---
+*Architected and Engineered with precision.*
