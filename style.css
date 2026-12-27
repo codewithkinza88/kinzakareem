@@ -1148,3 +1148,50 @@ button { border: none; background: none; font-family: inherit; }
   .contact-actions .btn { width: 100%; }
   .footer-inner { text-align: center; justify-content: center; }
 }
+
+/* Final polish for upgraded sections (existing theme tokens) */
+body { background: var(--bg-base); color: var(--charcoal); font-family: 'Plus Jakarta Sans', sans-serif; }
+header.site-header { background: var(--bg-dark) !important; }
+.mobile-nav { display: none !important; }
+.mobile-nav.open { display: flex !important; flex-direction: column; position: fixed; inset: 0; z-index: 90; background: var(--bg-dark); align-items: center; justify-content: center; gap: 2rem; }
+.mobile-nav-link { color: #ffffff; text-decoration: none; font-family: 'DM Serif Display', serif; font-size: 2rem; }
+.hero-centered .hero-eyebrow { color: rgba(255,255,255,0.65); display: flex; align-items: center; gap: 0.6rem; letter-spacing: 0.14em; font-size: 0.78rem; font-weight: 700; }
+.eyebrow-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--terracotta); display: inline-block; }
+.hero-description { color: rgba(255,255,255,0.74); font-size: 1.05rem; line-height: 1.8; margin: 0 auto 2rem; }
+.hero-centered .btn-ghost { color: #ffffff; border-color: rgba(255,255,255,0.35); }
+.section-label { display: inline-block; color: var(--terracotta); font-weight: 800; letter-spacing: 0.16em; font-size: 0.78rem; text-transform: uppercase; margin-bottom: 1rem; }
+.section-heading { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(2.2rem, 4.5vw, 3.4rem); line-height: 1.12; color: var(--charcoal); margin: 0 0 1.5rem; }
+.section-header { margin-bottom: 2.5rem; }
+.section-intro { color: var(--text-muted); line-height: 1.75; max-width: 680px; }
+.about-section, .skills-section, .projects-section, .contact-section { padding: 6rem 6%; }
+.about-section { background: var(--bg-white); }
+.skills-section { background: var(--bg-base); }
+.projects-section { background: var(--bg-white); }
+.contact-section { background: var(--bg-base); }
+.about-inner, .skills-inner, .projects-inner, .contact-inner { max-width: 1200px; margin: 0 auto; }
+.about-text { color: var(--charcoal-light); line-height: 1.85; font-size: 1.05rem; margin-bottom: 1.25rem; max-width: 860px; }
+.identity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin-top: 2.5rem; }
+.identity-card { background: var(--bg-base); border: 1px solid var(--border-light); border-radius: 16px; padding: 1.75rem; }
+.identity-label { letter-spacing: 0.1em; font-size: 0.85rem; margin-bottom: 0.75rem; }
+.identity-card p { color: var(--charcoal-light); line-height: 1.7; }
+.skills-grid, .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+.skill-card, .project-card { background: var(--bg-white); border: 1px solid var(--border-light); border-radius: 16px; padding: 2rem; }
+.projects-section .project-card { background: var(--bg-base); }
+.skill-number, .card-number { display: block; color: var(--terracotta); font-weight: 800; letter-spacing: 0.12em; margin-bottom: 1rem; }
+.skill-name, .card-title { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.55rem; margin-bottom: 0.75rem; color: var(--charcoal); }
+.skill-desc, .card-description { color: var(--text-muted); line-height: 1.75; }
+.card-meta { display: block; color: var(--terracotta); font-weight: 800; letter-spacing: 0.14em; font-size: 0.72rem; margin-bottom: 0.75rem; }
+.card-content { display: flex; flex-direction: column; width: 100%; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+.tag { border: 1px solid var(--border-light); border-radius: 999px; padding: 0.3rem 0.7rem; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; color: var(--charcoal-light); background: var(--bg-white); }
+.contact-card { background: var(--bg-white); border: 1px solid var(--border-light); border-radius: 24px; padding: 4rem 3rem; text-align: center; }
+.contact-heading { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(2.2rem, 4.5vw, 3.4rem); margin-bottom: 1rem; }
+.contact-copy { color: var(--text-muted); line-height: 1.8; max-width: 640px; margin: 0 auto; }
+.site-footer { background: var(--bg-dark); padding: 2.5rem 6%; }
+.footer-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: space-between; }
+.footer-logo { font-family: 'DM Serif Display', serif; color: #ffffff; font-size: 1.4rem; }
+.footer-links { display: flex; gap: 1.5rem; flex-wrap: wrap; justify-content: center; }
+.footer-link { color: rgba(255,255,255,0.72); text-decoration: none; font-weight: 600; font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.footer-link:hover { color: var(--terracotta); }
+@media (max-width: 768px) { .about-section, .skills-section, .projects-section, .contact-section { padding: 4rem 6%; } .contact-card { padding: 3rem 1.5rem; } .footer-inner { flex-direction: column; text-align: center; } }
+.footer-copy { color: rgba(255,255,255,0.55); }
