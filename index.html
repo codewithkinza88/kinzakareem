@@ -17,38 +17,36 @@
 </head>
 <body>
 <canvas id="cursor-canvas" aria-hidden="true"></canvas>
-<header class="header" id="top">
+<header class="site-header" id="top">
 <a href="#top" class="logo" aria-label="Back to top">Kinza Kareem</a>
-<nav class="nav" aria-label="Primary Navigation">
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#certifications">Certifications</a>
-<a href="#education">Education</a>
-<a href="#contact" class="nav-cta">Contact</a>
+<nav class="main-nav" aria-label="Primary Navigation">
+<a href="#about" class="nav-link">About</a>
+<a href="#skills" class="nav-link">Skills</a>
+<a href="#projects" class="nav-link">Projects</a>
+<a href="#certifications" class="nav-link">Certifications</a>
+<a href="#education" class="nav-link">Education</a>
+<a href="#contact" class="nav-link nav-cta">Contact</a>
 </nav>
-<button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
 </header>
-<div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
-<nav aria-label="Mobile Navigation">
-<a href="#about" class="mobile-link">About</a>
-<a href="#skills" class="mobile-link">Skills</a>
-<a href="#projects" class="mobile-link">Projects</a>
-<a href="#certifications" class="mobile-link">Certifications</a>
-<a href="#education" class="mobile-link">Education</a>
-<a href="#contact" class="mobile-link">Contact</a>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+<a href="#about" class="mobile-nav-link">About</a>
+<a href="#skills" class="mobile-nav-link">Skills</a>
+<a href="#projects" class="mobile-nav-link">Projects</a>
+<a href="#certifications" class="mobile-nav-link">Certifications</a>
+<a href="#education" class="mobile-nav-link">Education</a>
+<a href="#contact" class="mobile-nav-link">Contact</a>
 </nav>
-</div>
 <main>
-<section class="hero-section hero-centered">
-<div class="hero-content">
-<div class="hero-badge"><span class="badge-dot"></span>AVAILABLE FOR COLLABORATION</div>
+<section class="hero-split hero-centered">
+<div class="hero-left hero-center-inner">
+<div class="hero-eyebrow"><span class="eyebrow-dot"></span>AVAILABLE FOR COLLABORATION</div>
 <h1 class="hero-title">Aspiring<br><em>Data</em><br>Scientist</h1>
-<p class="hero-tagline">Generative &amp; Agentic AI | Python, SQL &amp; Data Analytics</p>
-<p class="hero-bio">Hi! I&#8217;m <strong>Kinza Kareem</strong> &#8212; a BS Data Science student building practical projects with Python, SQL, data analytics, and Generative &amp; Agentic AI.</p>
+<p class="hero-subtitle">Generative &amp; Agentic AI | Python, SQL &amp; Data Analytics</p>
+<p class="hero-description">Hi! I&#8217;m <strong>Kinza Kareem</strong> &#8212; a BS Data Science student building practical projects with Python, SQL, data analytics, and Generative &amp; Agentic AI.</p>
 <div class="hero-actions">
-<a href="#projects" class="btn-primary">VIEW PROJECTS <span aria-hidden="true">&#8599;</span></a>
-<a href="#contact" class="btn-secondary">CONTACT ME</a>
+<a href="#projects" class="btn btn-primary">VIEW PROJECTS <span aria-hidden="true">&#8599;</span></a>
+<a href="#contact" class="btn btn-ghost">CONTACT ME</a>
 </div>
 <div class="hero-socials">
 <a href="https://github.com/codewithkinza88" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -58,81 +56,93 @@
 </div>
 </section>
 <section class="about-section" id="about">
-<div class="about-container">
-<div class="about-label">ABOUT</div>
-<h2 class="about-heading">Turning data into useful, intelligent products.</h2>
-<div class="about-body">
-<p>I am pursuing a <strong>BS in Data Science (2025&#8211;2029)</strong> at <strong>Baba Guru Nanak University, Nankana Sahib</strong>. My work focuses on data analytics, Python and SQL, machine learning basics, and Generative &amp; Agentic AI.</p>
-<p>I enjoy learning by building &#8212; from finance and weather applications to AI-assisted tools and database systems &#8212; and sharing that work openly on GitHub.</p>
-</div>
+<div class="about-inner">
+<div class="section-label">ABOUT</div>
+<div class="about-right">
+<h2 class="section-heading">Turning data into useful, intelligent products.</h2>
+<p class="about-text">I am pursuing a <strong>BS in Data Science (2025&#8211;2029)</strong> at <strong>Baba Guru Nanak University, Nankana Sahib</strong>. My work focuses on data analytics, Python and SQL, machine learning basics, and Generative &amp; Agentic AI.</p>
+<p class="about-text">I enjoy learning by building &#8212; from finance and weather applications to AI-assisted tools and database systems &#8212; and sharing that work openly on GitHub.</p>
 <div class="identity-grid">
-<div class="identity-card"><h3>FOCUS</h3><p>Data Analytics, Generative &amp; Agentic AI, and Machine Learning basics.</p></div>
-<div class="identity-card"><h3>CORE TOOLS</h3><p>Python, SQL, MySQL, Git/GitHub, and HTML/CSS/JavaScript.</p></div>
-<div class="identity-card"><h3>RECOGNITION</h3><p>Pak Angels Gen AI Top Performer and BijliCheck project team leader.</p></div>
+<article class="identity-card"><h3 class="identity-label">FOCUS</h3><p>Data Analytics, Generative &amp; Agentic AI, and Machine Learning basics.</p></article>
+<article class="identity-card"><h3 class="identity-label">CORE TOOLS</h3><p>Python, SQL, MySQL, Git/GitHub, and HTML/CSS/JavaScript.</p></article>
+<article class="identity-card"><h3 class="identity-label">RECOGNITION</h3><p>Pak Angels Gen AI Top Performer and BijliCheck project team leader.</p></article>
+</div>
 </div>
 </div>
 </section>
 <section class="skills-section" id="skills">
-<div class="skills-header"><span class="section-label">SKILLS</span><h2 class="section-title">Technical Skill Set</h2></div>
+<div class="skills-inner">
+<header class="section-header"><span class="section-label">SKILLS</span><h2 class="section-heading">Technical Skill Set</h2></header>
 <div class="skills-grid">
-<article class="skill-card"><div class="skill-card-num">01</div><h3>Python</h3><p>Building applications, automation, and data-focused projects with Python.</p></article>
-<article class="skill-card"><div class="skill-card-num">02</div><h3>SQL &amp; MySQL</h3><p>Designing databases and writing queries to organize and analyze structured data.</p></article>
-<article class="skill-card"><div class="skill-card-num">03</div><h3>Data Analytics</h3><p>Exploring data, finding patterns, and presenting clear, useful insights.</p></article>
-<article class="skill-card"><div class="skill-card-num">04</div><h3>Machine Learning Basics</h3><p>Foundations of machine learning concepts and their practical applications.</p></article>
-<article class="skill-card"><div class="skill-card-num">05</div><h3>Generative &amp; Agentic AI</h3><p>Building with generative AI tools and exploring agentic AI workflows.</p></article>
-<article class="skill-card"><div class="skill-card-num">06</div><h3>Git, GitHub &amp; Web</h3><p>Version control with Git/GitHub and building interfaces with HTML, CSS, and JavaScript.</p></article>
+<article class="skill-card"><span class="skill-number">01</span><h3 class="skill-name">Python</h3><p class="skill-desc">Building applications, automation, and data-focused projects with Python.</p></article>
+<article class="skill-card"><span class="skill-number">02</span><h3 class="skill-name">SQL &amp; MySQL</h3><p class="skill-desc">Designing databases and writing queries to organize and analyze structured data.</p></article>
+<article class="skill-card"><span class="skill-number">03</span><h3 class="skill-name">Data Analytics</h3><p class="skill-desc">Exploring data, finding patterns, and presenting clear, useful insights.</p></article>
+<article class="skill-card"><span class="skill-number">04</span><h3 class="skill-name">Machine Learning Basics</h3><p class="skill-desc">Foundations of machine learning concepts and their practical applications.</p></article>
+<article class="skill-card"><span class="skill-number">05</span><h3 class="skill-name">Generative &amp; Agentic AI</h3><p class="skill-desc">Building with generative AI tools and exploring agentic AI workflows.</p></article>
+<article class="skill-card"><span class="skill-number">06</span><h3 class="skill-name">Git, GitHub &amp; Web</h3><p class="skill-desc">Version control with Git/GitHub and building interfaces with HTML, CSS, and JavaScript.</p></article>
+</div>
 </div>
 </section>
 <section class="projects-section" id="projects">
-<div class="projects-header"><h2 class="section-title">Featured Projects</h2><p class="section-subtitle">Hands-on projects in data, AI, Python, databases, and everyday problem-solving.</p></div>
+<div class="projects-inner">
+<header class="section-header"><span class="section-label">PROJECTS</span><h2 class="section-heading">Featured Projects</h2><p class="section-intro">Hands-on projects in data, AI, Python, databases, and everyday problem-solving.</p></header>
 <div class="projects-grid">
-<article class="project-card"><div class="project-num">01</div><span class="project-category">AI &amp; SECURITY</span><h3 class="project-title">ThreatLens</h3><p class="project-desc">A project focused on identifying and understanding digital threats through an accessible, data-driven approach.</p><div class="project-tags"><span>AI</span><span>DATA</span></div><a class="project-link" href="https://github.com/codewithkinza88/threatlens" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></article>
-<article class="project-card"><div class="project-num">02</div><span class="project-category">DATA &amp; FINANCE</span><h3 class="project-title">Personal Finance Tracker</h3><p class="project-desc">A tool for recording and reviewing personal income and spending so everyday finances are easier to understand.</p><div class="project-tags"><span>FINANCE</span><span>TRACKING</span></div><a class="project-link" href="https://github.com/codewithkinza88/personal-finance-tracker" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></article>
-<article class="project-card"><div class="project-num">03</div><span class="project-category">DATA APPLICATION</span><h3 class="project-title">Weather Information App</h3><p class="project-desc">An application for looking up and presenting weather information in a clear, user-friendly way.</p><div class="project-tags"><span>WEATHER</span><span>APP</span></div><a class="project-link" href="https://github.com/codewithkinza88/weather-information-app" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></article>
-<article class="project-card"><div class="project-num">04</div><span class="project-category">GENERATIVE AI</span><h3 class="project-title">AI Your Personal Kitchen</h3><p class="project-desc">An AI-assisted kitchen companion that helps turn available ingredients and preferences into meal ideas.</p><div class="project-tags"><span>AI</span><span>FOOD</span></div><a class="project-link" href="https://github.com/codewithkinza88/Ai-Your-Personal-Kitchen" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></article>
-<article class="project-card"><div class="project-num">05</div><span class="project-category">PYTHON UTILITY</span><h3 class="project-title">Password Generator</h3><p class="project-desc">A utility for generating strong, random passwords quickly and easily.</p><div class="project-tags"><span>PYTHON</span><span>SECURITY</span></div><a class="project-link" href="https://github.com/codewithkinza88/password-generator" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></article>
-<article class="project-card"><div class="project-num">06</div><span class="project-category">PRODUCTIVITY</span><h3 class="project-title">To-Do List Application</h3><p class="project-desc">A task-management application for organizing daily work and keeping track of what needs to be done.</p><div class="project-tags"><span>TASKS</span><span>APP</span></div><a class="project-link" href="https://github.com/codewithkinza88/to-do-list-application" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></article>
-<article class="project-card"><div class="project-num">07</div><span class="project-category">MYSQL DATABASE</span><h3 class="project-title">Hotel Management System</h3><p class="project-desc">A MySQL ERP database project modeling the core records and operations of hotel management.</p><div class="project-tags"><span>MYSQL</span><span>ERP</span><span>DATABASE</span></div></article>
-<article class="project-card"><div class="project-num">08</div><span class="project-category">PYTHON &amp; FLET</span><h3 class="project-title">Habit Garden</h3><p class="project-desc">A Python/Flet habit tracker app that helps build consistency by making daily progress visible.</p><div class="project-tags"><span>PYTHON</span><span>FLET</span><span>HABITS</span></div></article>
+<article class="project-card"><div class="card-content"><span class="card-number">01</span><span class="card-meta">AI &amp; SECURITY</span><h3 class="card-title">ThreatLens</h3><p class="card-description">A project focused on identifying and understanding digital threats through an accessible, data-driven approach.</p><div class="tags"><span class="tag">AI</span><span class="tag">DATA</span></div><a class="project-link" href="https://github.com/codewithkinza88/threatlens" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></div></article>
+<article class="project-card"><div class="card-content"><span class="card-number">02</span><span class="card-meta">DATA &amp; FINANCE</span><h3 class="card-title">Personal Finance Tracker</h3><p class="card-description">A tool for recording and reviewing personal income and spending so everyday finances are easier to understand.</p><div class="tags"><span class="tag">FINANCE</span><span class="tag">TRACKING</span></div><a class="project-link" href="https://github.com/codewithkinza88/personal-finance-tracker" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></div></article>
+<article class="project-card"><div class="card-content"><span class="card-number">03</span><span class="card-meta">DATA APPLICATION</span><h3 class="card-title">Weather Information App</h3><p class="card-description">An application for looking up and presenting weather information in a clear, user-friendly way.</p><div class="tags"><span class="tag">WEATHER</span><span class="tag">APP</span></div><a class="project-link" href="https://github.com/codewithkinza88/weather-information-app" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></div></article>
+<article class="project-card"><div class="card-content"><span class="card-number">04</span><span class="card-meta">GENERATIVE AI</span><h3 class="card-title">AI Your Personal Kitchen</h3><p class="card-description">An AI-assisted kitchen companion that helps turn available ingredients and preferences into meal ideas.</p><div class="tags"><span class="tag">AI</span><span class="tag">FOOD</span></div><a class="project-link" href="https://github.com/codewithkinza88/Ai-Your-Personal-Kitchen" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></div></article>
+<article class="project-card"><div class="card-content"><span class="card-number">05</span><span class="card-meta">PYTHON UTILITY</span><h3 class="card-title">Password Generator</h3><p class="card-description">A utility for generating strong, random passwords quickly and easily.</p><div class="tags"><span class="tag">PYTHON</span><span class="tag">SECURITY</span></div><a class="project-link" href="https://github.com/codewithkinza88/password-generator" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></div></article>
+<article class="project-card"><div class="card-content"><span class="card-number">06</span><span class="card-meta">PRODUCTIVITY</span><h3 class="card-title">To-Do List Application</h3><p class="card-description">A task-management application for organizing daily work and keeping track of what needs to be done.</p><div class="tags"><span class="tag">TASKS</span><span class="tag">APP</span></div><a class="project-link" href="https://github.com/codewithkinza88/to-do-list-application" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY <span aria-hidden="true">&#8599;</span></a></div></article>
+<article class="project-card"><div class="card-content"><span class="card-number">07</span><span class="card-meta">MYSQL DATABASE</span><h3 class="card-title">Hotel Management System</h3><p class="card-description">A MySQL ERP database project modeling the core records and operations of hotel management.</p><div class="tags"><span class="tag">MYSQL</span><span class="tag">ERP</span><span class="tag">DATABASE</span></div></div></article>
+<article class="project-card"><div class="card-content"><span class="card-number">08</span><span class="card-meta">PYTHON &amp; FLET</span><h3 class="card-title">Habit Garden</h3><p class="card-description">A Python/Flet habit tracker app that helps build consistency by making daily progress visible.</p><div class="tags"><span class="tag">PYTHON</span><span class="tag">FLET</span><span class="tag">HABITS</span></div></div></article>
+</div>
 </div>
 </section>
 <section class="skills-section" id="certifications">
-<div class="skills-header"><span class="section-label">CERTIFICATIONS &amp; ACHIEVEMENTS</span><h2 class="section-title">Learning &amp; Recognition</h2></div>
+<div class="skills-inner">
+<header class="section-header"><span class="section-label">CERTIFICATIONS &amp; ACHIEVEMENTS</span><h2 class="section-heading">Learning &amp; Recognition</h2></header>
 <div class="skills-grid">
-<article class="skill-card"><div class="skill-card-num">01</div><h3>Google Certifications</h3><p>10 Google certifications in AI &amp; Data Analytics.</p></article>
-<article class="skill-card"><div class="skill-card-num">02</div><h3>HEC DLSEI 3.0</h3><p>Selected for HEC DLSEI 3.0 (Coursera).</p></article>
-<article class="skill-card"><div class="skill-card-num">03</div><h3>Pak Angels Gen AI</h3><p>Recognized as a Pak Angels Gen AI Top Performer.</p></article>
-<article class="skill-card"><div class="skill-card-num">04</div><h3>BijliCheck</h3><p>Team leader for the BijliCheck project.</p></article>
+<article class="skill-card"><span class="skill-number">01</span><h3 class="skill-name">Google Certifications</h3><p class="skill-desc">10 Google certifications in AI &amp; Data Analytics.</p></article>
+<article class="skill-card"><span class="skill-number">02</span><h3 class="skill-name">HEC DLSEI 3.0</h3><p class="skill-desc">Selected for HEC DLSEI 3.0 (Coursera).</p></article>
+<article class="skill-card"><span class="skill-number">03</span><h3 class="skill-name">Pak Angels Gen AI</h3><p class="skill-desc">Recognized as a Pak Angels Gen AI Top Performer.</p></article>
+<article class="skill-card"><span class="skill-number">04</span><h3 class="skill-name">BijliCheck</h3><p class="skill-desc">Team leader for the BijliCheck project.</p></article>
+</div>
 </div>
 </section>
 <section class="about-section" id="education">
-<div class="about-container">
-<div class="about-label">EDUCATION</div>
-<h2 class="about-heading">BS Data Science</h2>
-<div class="about-body"><p><strong>Baba Guru Nanak University, Nankana Sahib</strong><br>BSDS &#8212; 2025&#8211;2029</p></div>
+<div class="about-inner">
+<div class="section-label">EDUCATION</div>
+<div class="about-right">
+<h2 class="section-heading">BS Data Science</h2>
+<p class="about-text"><strong>Baba Guru Nanak University, Nankana Sahib</strong><br>BSDS &#8212; 2025&#8211;2029</p>
+</div>
 </div>
 </section>
 <section class="contact-section" id="contact">
+<div class="contact-inner">
 <div class="contact-card">
-<span class="section-label">&#8212; CONTACT</span>
+<span class="section-label">CONTACT</span>
 <h2 class="contact-heading">Let&#8217;s connect on the next build.</h2>
-<p class="contact-desc">Reach out for collaborations, project discussions, internships, or learning opportunities in data science and AI.</p>
+<p class="contact-copy">Reach out for collaborations, project discussions, internships, or learning opportunities in data science and AI.</p>
 <div class="contact-actions">
-<a class="btn-primary" href="mailto:dsanalystkinza@gmail.com">dsanalystkinza@gmail.com</a>
-<a class="btn-secondary contact-secondary" href="https://www.linkedin.com/in/kinzakareem" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a class="btn-secondary contact-secondary" href="https://github.com/codewithkinza88" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a class="btn btn-primary" href="mailto:dsanalystkinza@gmail.com">dsanalystkinza@gmail.com</a>
+<a class="btn btn-ghost contact-ghost" href="https://www.linkedin.com/in/kinzakareem" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn btn-ghost contact-ghost" href="https://github.com/codewithkinza88" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
 </div>
 </div>
 </section>
 </main>
-<footer class="footer">
-<span class="footer-name">Kinza Kareem</span>
-<nav class="footer-nav" aria-label="Footer social links">
-<a href="https://www.linkedin.com/in/kinzakareem" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a href="https://github.com/codewithkinza88" target="_blank" rel="noopener noreferrer">GitHub</a>
-<a href="mailto:dsanalystkinza@gmail.com">Email</a>
+<footer class="site-footer">
+<div class="footer-inner">
+<span class="footer-logo">Kinza Kareem</span>
+<nav class="footer-links" aria-label="Footer social links">
+<a class="footer-link" href="https://www.linkedin.com/in/kinzakareem" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="footer-link" href="https://github.com/codewithkinza88" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a class="footer-link" href="mailto:dsanalystkinza@gmail.com">Email</a>
 </nav>
 <span class="footer-copy">&#169; 2026 Kinza Kareem</span>
+</div>
 </footer>
 <script src="script.js"></script>
 </body>
